@@ -1,7 +1,13 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npm install @clerk/nextjs@latest)"
+      "Bash(npm install @clerk/nextjs@latest)",
+      "Bash(git -C /Users/mac/liftingdiarycourse log --oneline | head -10)",
+      "mcp__neon__run_sql"
     ]
-  }
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "neon"
+  ]
 }
