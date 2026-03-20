@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## IMPORTANT: Docs-First Rule
+
+**Before generating any code, Claude Code MUST first read and refer to the relevant documentation files in the `/docs` directory.** All implementation decisions should align with the guidelines, patterns, and specifications found there. Do not generate code based on assumptions — check `/docs` first.
+
 ## Commands
 
 ```bash

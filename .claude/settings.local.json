@@ -3,7 +3,10 @@
     "allow": [
       "Bash(npm install @clerk/nextjs@latest)",
       "Bash(git -C /Users/mac/liftingdiarycourse log --oneline | head -10)",
-      "mcp__neon__run_sql"
+      "mcp__neon__run_sql",
+      "Bash(npm run:*)",
+      "Bash(npx shadcn@latest add calendar popover --yes 2>&1)",
+      "Bash(npm install:*)"
     ]
   },
   "enableAllProjectMcpServers": true,
